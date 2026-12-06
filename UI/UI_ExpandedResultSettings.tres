@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://bvqxjbh5sbkj7"]
+
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="1_ifddn"]
+
+[resource]
+font = ExtResource("1_ifddn")
+font_size = 24

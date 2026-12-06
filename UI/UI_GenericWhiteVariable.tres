@@ -1,0 +1,6 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://b5q5wrk58f6ed"]
+
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="1_dylw7"]
+
+[resource]
+font = ExtResource("1_dylw7")

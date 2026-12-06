@@ -1,0 +1,6 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://dysoh8prgbr8h"]
+
+[ext_resource type="FontFile" uid="uid://ciqqomljge65k" path="res://SansationFont/Sansation-Bold.ttf" id="1_ab2de"]
+
+[resource]
+font = ExtResource("1_ab2de")

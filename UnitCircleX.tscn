@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bi0ssjkttcxac"]
+
+[ext_resource type="Material" uid="uid://7fk2abju3e81" path="res://Materials/MAT_UnitCircleX.tres" id="1_bgnep"]
+[ext_resource type="Script" uid="uid://dgvlo7g053bu0" path="res://Scripts/UnitCircleX.gd" id="1_ekf7i"]
+[ext_resource type="ArrayMesh" uid="uid://7ld7ovy1s4jc" path="res://Models/UnitCircleX_Bound.obj" id="2_1nit1"]
+[ext_resource type="Material" uid="uid://jnw15xd8v7mg" path="res://Materials/MAT_SineFunc.tres" id="3_bgnep"]
+[ext_resource type="ArrayMesh" uid="uid://1tskl7byveak" path="res://Models/RotnMarkerX.obj" id="4_1nit1"]
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="4_mqoje"]
+[ext_resource type="Texture2D" uid="uid://cjkh5kj2jmd65" path="res://Textures/UnitCircleTweaked_White.png" id="7_ii2vp"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ylkns"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_h5toa"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2e6f5"]
+transparency = 1
+albedo_color = Color(1, 0.45241636, 0.38395938, 1)
+albedo_texture = ExtResource("7_ii2vp")
+emission_enabled = true
+emission = Color(1, 0.4509804, 0.38431373, 1)
+emission_energy_multiplier = 5.0
+
+[node name="UnitCircleX" type="Node3D" unique_id=62897198]
+script = ExtResource("1_ekf7i")
+
+[node name="UnitCircleX_Bound" type="MeshInstance3D" parent="." unique_id=76315126]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, 0, 0)
+rotation_order = 0
+mesh = ExtResource("2_1nit1")
+surface_material_override/0 = ExtResource("1_bgnep")
+
+[node name="RotnMarkerX" type="MeshInstance3D" parent="UnitCircleX_Bound" unique_id=1112679528]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("4_1nit1")
+surface_material_override/0 = ExtResource("1_bgnep")
+
+[node name="INFO_RotnMarkerRotn" type="Label3D" parent="UnitCircleX_Bound/RotnMarkerX" unique_id=1913352448]
+transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 1, 0, 1.2, 0)
+visible = false
+billboard = 1
+no_depth_test = true
+outline_modulate = Color(1, 0.30980393, 0.30980393, 1)
+text = "rotn: 0.00 deg, 0.00π rad"
+font = ExtResource("4_mqoje")
+font_size = 20
+outline_size = 4
+
+[node name="INFO_RotnMatrixX" type="Label3D" parent="UnitCircleX_Bound/RotnMarkerX" unique_id=744241345]
+visible = false
+
+[node name="SineVisRough" type="Node3D" parent="." unique_id=483028742]
+visible = false
+
+[node name="SineVis" type="MeshInstance3D" parent="SineVisRough" unique_id=323966057]
+transform = Transform3D(-4.371139e-08, 1, 0, 4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_ylkns")
+surface_material_override/0 = ExtResource("3_bgnep")
+
+[node name="SineVis2" type="MeshInstance3D" parent="SineVisRough" unique_id=2109252355]
+transform = Transform3D(-4.371139e-08, 1, 0, 4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, -4.371139e-08, 0, 0, -2)
+mesh = SubResource("PlaneMesh_ylkns")
+surface_material_override/0 = ExtResource("3_bgnep")
+
+[node name="UnitCircleOverlayConcept" type="MeshInstance3D" parent="." unique_id=1367060663]
+transform = Transform3D(-8.785989e-08, 2.01, 0, -2.01, -8.785989e-08, 0, 0, 0, 2.01, 0, 0, 0)
+visible = false
+mesh = SubResource("PlaneMesh_h5toa")
+surface_material_override/0 = SubResource("StandardMaterial3D_2e6f5")

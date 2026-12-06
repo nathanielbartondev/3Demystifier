@@ -1,0 +1,1816 @@
+[gd_scene format=3 uid="uid://dd43yuit6issv"]
+
+[ext_resource type="Script" uid="uid://b3srvo7jcqw6r" path="res://Scripts/TransformUI.gd" id="1_lhwxw"]
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="1_xxrax"]
+[ext_resource type="FontFile" uid="uid://cdmvbsqvrhshb" path="res://Sansation/Sansation-Regular.ttf" id="4_f1vw6"]
+[ext_resource type="LabelSettings" uid="uid://ws5uh87tmr5o" path="res://UI/UI_XScalar.tres" id="4_t1425"]
+[ext_resource type="Texture2D" uid="uid://djjwumk5ollww" path="res://Textures/MatrLeftBracket.png" id="5_8ji7v"]
+[ext_resource type="LabelSettings" uid="uid://dvoyj7d054j5y" path="res://UI/UI_XLabelSettings.tres" id="5_12lk8"]
+[ext_resource type="LabelSettings" uid="uid://c0tgbga7cgopi" path="res://UI/UI_YScalar.tres" id="5_iub0k"]
+[ext_resource type="LabelSettings" uid="uid://b857obhwnd30e" path="res://UI/UI_ZScalar.tres" id="6_hia5e"]
+[ext_resource type="LabelSettings" uid="uid://cua5o5rlnyi62" path="res://UI/UI_YLabelSettings.tres" id="6_u7823"]
+[ext_resource type="LabelSettings" uid="uid://dvgxit1471fcb" path="res://UI/UI_ZLabelSettings.tres" id="7_8ji7v"]
+[ext_resource type="FontFile" uid="uid://ciqqomljge65k" path="res://SansationFont/Sansation-Bold.ttf" id="7_nqe1q"]
+[ext_resource type="Texture2D" uid="uid://blohbmhessfqm" path="res://Textures/FocusIcon.png" id="8_85ors"]
+[ext_resource type="Texture2D" uid="uid://bfem841a8ct8v" path="res://Textures/MatrRightBracket.png" id="9_kg71u"]
+[ext_resource type="LabelSettings" uid="uid://c8n6ap65aas5v" path="res://UI/UI_Y_AngleReadout.tres" id="10_1yrig"]
+[ext_resource type="LabelSettings" uid="uid://dysoh8prgbr8h" path="res://UI/UI_HeaderLabelSettings.tres" id="10_iub0k"]
+[ext_resource type="LabelSettings" uid="uid://ddpmilig0s7id" path="res://UI/UI_Z_AngleReadout.tres" id="11_wp6dv"]
+[ext_resource type="LabelSettings" uid="uid://dqaj4vde74o1q" path="res://UI/UI_X_AngleReadout.tres" id="12_h62o7"]
+[ext_resource type="LabelSettings" uid="uid://dc7otqv8rog2d" path="res://UI/UI_X_Translate_Settings.tres" id="17_dqeo0"]
+[ext_resource type="LabelSettings" uid="uid://b5q5wrk58f6ed" path="res://UI/UI_GenericWhiteVariable.tres" id="17_hia5e"]
+[ext_resource type="LabelSettings" uid="uid://bvqxjbh5sbkj7" path="res://UI/UI_ExpandedResultSettings.tres" id="17_jqi7j"]
+[ext_resource type="LabelSettings" uid="uid://deplur3oobtwj" path="res://UI/UI_Y_Translate_Settings.tres" id="18_jqi7j"]
+[ext_resource type="LabelSettings" uid="uid://cnjnn0mrd1m48" path="res://UI/UI_Z_Translate_Settings.tres" id="19_4aity"]
+[ext_resource type="LabelSettings" uid="uid://q42w4xi0vc6q" path="res://UI/UI_X_AngleReadout_Small.tres" id="20_8yayf"]
+[ext_resource type="LabelSettings" uid="uid://dkk8sxhalw7o5" path="res://UI/UI_Y_AngleReadout_Small.tres" id="21_nqe1q"]
+[ext_resource type="LabelSettings" uid="uid://bog1bvr4qsqkc" path="res://UI/UI_Z_AngleReadout_Small.tres" id="22_85ors"]
+[ext_resource type="LabelSettings" uid="uid://bubn5q6tuymox" path="res://UI/UI_XScalar_Small.tres" id="23_ylu7f"]
+[ext_resource type="LabelSettings" uid="uid://v5t0gffnwp1y" path="res://UI/UI_YScalar_Small.tres" id="24_8llsk"]
+[ext_resource type="LabelSettings" uid="uid://jjixkkpxd7pl" path="res://UI/UI_ZScalar_Small.tres" id="25_p10wd"]
+[ext_resource type="Texture2D" uid="uid://dfuxasuka5yx2" path="res://Textures/ExpandedMatrixBracket.png" id="28_ylu7f"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ylkns"]
+font = ExtResource("1_xxrax")
+outline_size = 4
+outline_color = Color(1, 0.30980393, 0.30980393, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_h5toa"]
+font = ExtResource("1_xxrax")
+outline_size = 4
+outline_color = Color(0.38039216, 0.65882355, 0.15294118, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_eid4m"]
+font = ExtResource("1_xxrax")
+outline_size = 4
+outline_color = Color(0.23921569, 0.23921569, 1, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_85ors"]
+font = ExtResource("7_nqe1q")
+font_color = Color(1, 0.19437584, 0.14415261, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ylu7f"]
+font = ExtResource("7_nqe1q")
+font_color = Color(0.47226483, 0.9999997, 0.39202684, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8llsk"]
+font = ExtResource("7_nqe1q")
+font_color = Color(0.4668082, 0.60845965, 1, 1)
+
+[sub_resource type="Theme" id="Theme_h5toa"]
+Button/icons/focus_icon = ExtResource("8_85ors")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2e6f5"]
+bg_color = Color(1, 0.8333334, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2931275, 0.25121465, 9.62615e-08, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="LabelSettings" id="LabelSettings_1yrig"]
+font = ExtResource("1_xxrax")
+font_color = Color(1, 0.5019608, 0.5019608, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_wp6dv"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 1, 0.5019608, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_h62o7"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 0.5019608, 1, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_p6rbw"]
+font = ExtResource("4_f1vw6")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_sbfka"]
+font = ExtResource("1_xxrax")
+font_color = Color(1, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ycdny"]
+font = ExtResource("1_xxrax")
+font_color = Color(1, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_sl2vs"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 1, 0.5019608, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gkfod"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 1, 0.5019608, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_oxycw"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 0.5019608, 1, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_c7tos"]
+font = ExtResource("1_xxrax")
+font_color = Color(0.5019608, 0.5019608, 1, 1)
+
+[node name="TransformWindow" type="Control" unique_id=472823195]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lhwxw")
+
+[node name="TransformControlsBG" type="ColorRect" parent="." unique_id=774965771]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -316.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TransformControlsBG" unique_id=612497194]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -137.5
+offset_right = 137.5
+offset_bottom = 529.0
+grow_horizontal = 2
+offset_transform_position = Vector2(0, 4)
+alignment = 1
+
+[node name="EulerHierarchyHeader" type="Label" parent="TransformControlsBG/VBoxContainer" unique_id=95230576]
+visible = false
+layout_mode = 2
+text = "GIMBAL HIERARCHY"
+label_settings = ExtResource("10_iub0k")
+
+[node name="EulerHierarchySelect" type="OptionButton" parent="TransformControlsBG/VBoxContainer" unique_id=394235727]
+visible = false
+layout_mode = 2
+item_count = 2
+popup/item_0/text = "Euler XYZ"
+popup/item_0/id = 0
+popup/item_1/text = "Euler YXZ"
+popup/item_1/id = 1
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer" unique_id=453059821]
+layout_mode = 2
+text = "OBJECT GLOBAL ROTATION  
+(degrees, XYZ Euler)"
+label_settings = ExtResource("10_iub0k")
+
+[node name="TextEntries" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=267150566]
+layout_mode = 2
+
+[node name="X" type="Label" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=1271117321]
+layout_mode = 2
+text = "X:"
+label_settings = SubResource("LabelSettings_ylkns")
+
+[node name="XEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=2068365141]
+layout_mode = 2
+placeholder_text = "x.xx"
+max_length = 5
+
+[node name="Y" type="Label" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=950747539]
+layout_mode = 2
+text = "Y:"
+label_settings = SubResource("LabelSettings_h5toa")
+
+[node name="YEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=2001339818]
+layout_mode = 2
+placeholder_text = "x.xx"
+max_length = 5
+
+[node name="Z" type="Label" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=1537993953]
+layout_mode = 2
+text = "Z:"
+label_settings = SubResource("LabelSettings_eid4m")
+
+[node name="ZEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TextEntries" unique_id=1729708620]
+layout_mode = 2
+placeholder_text = "x.xx"
+max_length = 5
+
+[node name="Sliders" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=1659498890]
+layout_mode = 2
+
+[node name="XSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/Sliders" unique_id=1256483922]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 360.0
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="YSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/Sliders" unique_id=850305239]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 360.0
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="ZSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/Sliders" unique_id=126001985]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 360.0
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="Label2" type="Label" parent="TransformControlsBG/VBoxContainer" unique_id=142592486]
+layout_mode = 2
+text = "OBJECT LOCAL SCALE"
+label_settings = ExtResource("10_iub0k")
+
+[node name="ScaleTextEntries" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=548643895]
+layout_mode = 2
+
+[node name="X" type="Label" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=1200960804]
+layout_mode = 2
+text = "X:"
+label_settings = ExtResource("4_t1425")
+
+[node name="XScaleEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=176721546]
+layout_mode = 2
+placeholder_text = "1.00"
+max_length = 5
+
+[node name="Y" type="Label" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=577438181]
+layout_mode = 2
+text = "Y:"
+label_settings = ExtResource("5_iub0k")
+
+[node name="YScaleEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=1215172864]
+layout_mode = 2
+placeholder_text = "1.00"
+max_length = 5
+
+[node name="Z" type="Label" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=1297094723]
+layout_mode = 2
+text = "Z:"
+label_settings = ExtResource("6_hia5e")
+
+[node name="ZScaleEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/ScaleTextEntries" unique_id=2111522251]
+layout_mode = 2
+placeholder_text = "1.00"
+max_length = 5
+
+[node name="ScaleSliders" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=1321072105]
+layout_mode = 2
+
+[node name="XScaleSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/ScaleSliders" unique_id=1668536007]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = 1.0
+max_value = 10.0
+step = 0.1
+value = 1.0
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="YScaleSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/ScaleSliders" unique_id=648576047]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = 1.0
+max_value = 10.0
+step = 0.1
+value = 1.0
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="ZScaleSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/ScaleSliders" unique_id=18015686]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = 1.0
+max_value = 10.0
+step = 0.1
+value = 1.0
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="Label3" type="Label" parent="TransformControlsBG/VBoxContainer" unique_id=787170582]
+layout_mode = 2
+text = "OBJECT TRANSLATION"
+label_settings = ExtResource("10_iub0k")
+
+[node name="TranslateTextEntries" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=712267032]
+layout_mode = 2
+
+[node name="X" type="Label" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=1864043048]
+layout_mode = 2
+text = "X:"
+label_settings = SubResource("LabelSettings_85ors")
+
+[node name="XTranslateEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=859181643]
+layout_mode = 2
+placeholder_text = "0.00"
+max_length = 5
+
+[node name="Y" type="Label" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=1281996898]
+layout_mode = 2
+text = "Y:"
+label_settings = SubResource("LabelSettings_ylu7f")
+
+[node name="YTranslateEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=1879378146]
+layout_mode = 2
+placeholder_text = "0.00"
+max_length = 5
+
+[node name="Z" type="Label" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=188706690]
+layout_mode = 2
+text = "Z:"
+label_settings = SubResource("LabelSettings_8llsk")
+
+[node name="ZTranslateEdit" type="LineEdit" parent="TransformControlsBG/VBoxContainer/TranslateTextEntries" unique_id=713002381]
+layout_mode = 2
+placeholder_text = "0.00"
+max_length = 5
+
+[node name="TranslateSliders" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=255149196]
+layout_mode = 2
+
+[node name="XTranslateSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/TranslateSliders" unique_id=1210457518]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = -10.0
+max_value = 10.0
+step = 0.05
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="YTranslateSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/TranslateSliders" unique_id=1186518870]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = -10.0
+max_value = 10.0
+step = 0.05
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="ZTranslateSlider" type="HSlider" parent="TransformControlsBG/VBoxContainer/TranslateSliders" unique_id=1690271162]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = -10.0
+max_value = 10.0
+step = 0.05
+allow_greater = true
+allow_lesser = true
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="RefocusCameraButton" type="Button" parent="TransformControlsBG/VBoxContainer" unique_id=1620978689]
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = SubResource("Theme_h5toa")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_2e6f5")
+text = " Refocus Camera "
+
+[node name="ShowHideInfo" type="ColorRect" parent="TransformControlsBG/VBoxContainer" unique_id=658521927]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+color = Color(0.2627451, 0.2627451, 0.2627451, 1)
+
+[node name="ShowHideInfo" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/ShowHideInfo" unique_id=1313086123]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RotationInfoHeader" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo" unique_id=336790315]
+layout_mode = 2
+text = "Show Rotation Info"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo" unique_id=1997788593]
+layout_mode = 2
+size_flags_vertical = 2
+
+[node name="HideXRotnInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=480379315]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=983964124]
+layout_mode = 2
+text = "X rotn"
+label_settings = ExtResource("12_h62o7")
+
+[node name="HideYRotnInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=1034820794]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label2" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=2031780068]
+layout_mode = 2
+text = "Y rotn"
+label_settings = ExtResource("10_1yrig")
+
+[node name="HideZRotnInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=1753976782]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label3" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer" unique_id=168923994]
+layout_mode = 2
+text = "Z rotn"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="LocationInfoHeader" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo" unique_id=678795123]
+layout_mode = 2
+text = "Show Basis Vector Location Info"
+label_settings = ExtResource("10_iub0k")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo" unique_id=2028320371]
+layout_mode = 2
+size_flags_vertical = 2
+
+[node name="HideXLocInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=413912435]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=1514510063]
+layout_mode = 2
+text = "X basis"
+label_settings = SubResource("LabelSettings_1yrig")
+
+[node name="HideYLocInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=409831296]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label2" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=1258192179]
+layout_mode = 2
+text = "Y basis"
+label_settings = SubResource("LabelSettings_wp6dv")
+
+[node name="HideZLocInfo" type="CheckBox" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=1287516514]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Label3" type="Label" parent="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2" unique_id=966493855]
+layout_mode = 2
+text = "Z basis"
+label_settings = SubResource("LabelSettings_h62o7")
+
+[node name="Matrix" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=476396821]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix" unique_id=1417777902]
+layout_mode = 2
+text = "Model Matrix"
+label_settings = SubResource("LabelSettings_p6rbw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer/Matrix" unique_id=1143389693]
+layout_mode = 2
+
+[node name="LeftBracket" type="TextureRect" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=1360867588]
+layout_mode = 2
+texture = ExtResource("5_8ji7v")
+
+[node name="BasisX" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=248114147]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Xval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisX" unique_id=1469181337]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("5_12lk8")
+horizontal_alignment = 1
+
+[node name="Yval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisX" unique_id=847212089]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_sbfka")
+horizontal_alignment = 1
+
+[node name="Zval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisX" unique_id=401093260]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_ycdny")
+horizontal_alignment = 1
+
+[node name="Wval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisX" unique_id=579279149]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_ycdny")
+horizontal_alignment = 1
+
+[node name="BasisY" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=1707876967]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Xval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisY" unique_id=430640440]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("6_u7823")
+horizontal_alignment = 1
+
+[node name="Yval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisY" unique_id=852425174]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_sl2vs")
+horizontal_alignment = 1
+
+[node name="Zval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisY" unique_id=1085784265]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_gkfod")
+horizontal_alignment = 1
+
+[node name="Wval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisY" unique_id=1957215067]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_gkfod")
+horizontal_alignment = 1
+
+[node name="BasisZ" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=1735363804]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Xval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisZ" unique_id=1325289456]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("7_8ji7v")
+horizontal_alignment = 1
+
+[node name="Yval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisZ" unique_id=2074215785]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_oxycw")
+horizontal_alignment = 1
+
+[node name="Zval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisZ" unique_id=1293817169]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_c7tos")
+horizontal_alignment = 1
+
+[node name="Wval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisZ" unique_id=1185086416]
+layout_mode = 2
+text = "0.00"
+label_settings = SubResource("LabelSettings_c7tos")
+horizontal_alignment = 1
+
+[node name="BasisW" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=1009296782]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="Xval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisW" unique_id=219682649]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_dqeo0")
+horizontal_alignment = 1
+
+[node name="Yval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisW" unique_id=187794866]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("18_jqi7j")
+horizontal_alignment = 1
+
+[node name="Zval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisW" unique_id=784960424]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("19_4aity")
+horizontal_alignment = 1
+
+[node name="Wval" type="Label" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer/BasisW" unique_id=572892381]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("17_hia5e")
+horizontal_alignment = 1
+
+[node name="RightBracket" type="TextureRect" parent="TransformControlsBG/VBoxContainer/Matrix/HBoxContainer" unique_id=1853224118]
+layout_mode = 2
+texture = ExtResource("9_kg71u")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer" unique_id=1057680498]
+layout_mode = 2
+
+[node name="ShowExpandedMatrix" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2" unique_id=1067212324]
+layout_mode = 2
+text = "Show expanded matrix"
+
+[node name="ExpandedMatrixOptionsBG" type="ColorRect" parent="TransformControlsBG/VBoxContainer/VBoxContainer2" unique_id=345106447]
+visible = false
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+offset_transform_position = Vector2(0, -4)
+color = Color(0.2627451, 0.2627451, 0.2627451, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG" unique_id=1438710666]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -137.5
+offset_top = -32.0
+offset_right = 137.5
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer" unique_id=2114347293]
+layout_mode = 2
+
+[node name="X_Rotn" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=1542426794]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=1317214302]
+layout_mode = 2
+text = "X Rotn"
+label_settings = ExtResource("20_8yayf")
+
+[node name="Y_Rotn" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=528319805]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label2" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=509096109]
+layout_mode = 2
+text = "Y Rotn"
+label_settings = ExtResource("21_nqe1q")
+
+[node name="Z_Rotn" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=330823544]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label3" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer" unique_id=751411536]
+layout_mode = 2
+text = "Z Rotn"
+label_settings = ExtResource("22_85ors")
+
+[node name="HSeparator" type="HSeparator" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer" unique_id=882147989]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer" unique_id=224350458]
+layout_mode = 2
+
+[node name="X_Scalar" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=1060442647]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=1924247629]
+layout_mode = 2
+text = "X Scalar"
+label_settings = ExtResource("23_ylu7f")
+
+[node name="Y_Scalar" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=2065211458]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label2" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=201939380]
+layout_mode = 2
+text = "Y Scalar"
+label_settings = ExtResource("24_8llsk")
+
+[node name="Z_Scalar" type="CheckBox" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=1542916148]
+layout_mode = 2
+button_pressed = true
+
+[node name="Label3" type="Label" parent="TransformControlsBG/VBoxContainer/VBoxContainer2/ExpandedMatrixOptionsBG/VBoxContainer/HBoxContainer2" unique_id=1812997931]
+layout_mode = 2
+text = "Z Scalar"
+label_settings = ExtResource("25_p10wd")
+
+[node name="ShowSpatialPlanes" type="CheckBox" parent="TransformControlsBG/VBoxContainer" unique_id=1788920053]
+layout_mode = 2
+text = "Show spatial planes"
+
+[node name="ShowEulerGimbals" type="CheckBox" parent="TransformControlsBG/VBoxContainer" unique_id=1000971636]
+layout_mode = 2
+button_pressed = true
+text = "Show Euler gimbals"
+
+[node name="ShowLocalBasisVectors" type="CheckBox" parent="TransformControlsBG/VBoxContainer" unique_id=1537933108]
+layout_mode = 2
+button_pressed = true
+text = "Show local basis vectors"
+
+[node name="ShowWorldGrid" type="CheckBox" parent="TransformControlsBG/VBoxContainer" unique_id=1411019405]
+layout_mode = 2
+button_pressed = true
+text = "Show world grid"
+
+[node name="ShowWorldAxes" type="CheckBox" parent="TransformControlsBG/VBoxContainer" unique_id=72723150]
+layout_mode = 2
+button_pressed = true
+text = "Show world axes"
+
+[node name="MatrixExpandedBG" type="ColorRect" parent="." unique_id=2006632858]
+layout_mode = 1
+offset_right = 988.0
+offset_bottom = 550.0
+color = Color(0, 0, 0, 0.54901963)
+
+[node name="MatrixExpanded" type="VBoxContainer" parent="MatrixExpandedBG" unique_id=252591180]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+
+[node name="HEAD_MatrixExpanded" type="Label" parent="MatrixExpandedBG/MatrixExpanded" unique_id=235023715]
+layout_mode = 2
+text = "Model Matrix Composition"
+label_settings = SubResource("LabelSettings_p6rbw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Matrix" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded" unique_id=143597353]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="LeftBracket" type="TextureRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix" unique_id=555207983]
+layout_mode = 2
+texture = ExtResource("28_ylu7f")
+flip_h = true
+
+[node name="Elements" type="GridContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix" unique_id=885793290]
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 4
+
+[node name="ElementBG1" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=207973687]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.25882354, 0.13725491, 0.13725491, 0.2509804)
+
+[node name="BasisX_Xval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1" unique_id=1174475721]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.0
+offset_top = -41.5
+offset_right = 78.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Xval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms" unique_id=1778574448]
+layout_mode = 2
+
+[node name="Xval" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term1" unique_id=2041518484]
+layout_mode = 2
+text = "   cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term1" unique_id=1731160188]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Xval3" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term1" unique_id=1367928211]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term1" unique_id=1754124957]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Xval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms" unique_id=158017283]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term2" unique_id=952338100]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="XScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Term2" unique_id=1479742170]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("4_t1425")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms" unique_id=494424832]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Xval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms" unique_id=1678007237]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_XX" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG1/BasisX_Xval_Terms/Xval_Result" unique_id=1318485110]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG2" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=513352113]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.10608334, 0.19, 0.095, 0.2509804)
+
+[node name="BasisY_Xval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2" unique_id=1346648177]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -82.0
+offset_top = -41.5
+offset_right = 82.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Xval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms" unique_id=1412029722]
+layout_mode = 2
+
+[node name="Xval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term1" unique_id=1886937700]
+layout_mode = 2
+text = "  -cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term1" unique_id=1903378408]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Xval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term1" unique_id=967706517]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term1" unique_id=312438260]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Xval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms" unique_id=121037000]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term2" unique_id=613956120]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="YScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Term2" unique_id=1324777548]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("5_iub0k")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms" unique_id=407336633]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Xval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms" unique_id=299292858]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_YX" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG2/BasisY_Xval_Terms/Xval_Result" unique_id=18022358]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG3" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=860423839]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.11339999, 0.11661999, 0.21, 0.2509804)
+
+[node name="BasisZ_Xval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3" unique_id=385929444]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -41.5
+offset_right = 38.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Xval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms" unique_id=982134102]
+layout_mode = 2
+
+[node name="Xval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms/Xval_Term1" unique_id=1520411328]
+layout_mode = 2
+text = "  sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms/Xval_Term1" unique_id=292848525]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Xval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms" unique_id=2027131354]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms/Xval_Term2" unique_id=1981445087]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ZScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms/Xval_Term2" unique_id=108012186]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("6_hia5e")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms" unique_id=1215975381]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Xval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms" unique_id=1432196192]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_ZX" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG3/BasisZ_Xval_Terms/Xval_Result" unique_id=742733517]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG4" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=894630233]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.17, 0.17, 0.17, 0.49803922)
+
+[node name="BasisW_Xval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG4" unique_id=450318284]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Xval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG4/BasisW_Xval_Terms" unique_id=323708453]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_WX" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG4/BasisW_Xval_Terms/Xval_Term1" unique_id=731332694]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_dqeo0")
+
+[node name="ElementBG5" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=712384528]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.25882354, 0.13725491, 0.13725491, 0.2509804)
+
+[node name="BasisX_Yval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5" unique_id=1626833823]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.0
+offset_top = -55.0
+offset_right = 114.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Yval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms" unique_id=556450726]
+layout_mode = 2
+
+[node name="Yval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term1" unique_id=1849612833]
+layout_mode = 2
+text = "   cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term1" unique_id=1825257902]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Yval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term1" unique_id=280055920]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term1" unique_id=1857458303]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Yval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms" unique_id=1253058562]
+layout_mode = 2
+
+[node name="Yval6" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=1163370892]
+layout_mode = 2
+text = " + sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=364867551]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Yval8" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=229417570]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=1571370438]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Yval10" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=890470986]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term2" unique_id=1430974790]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Yval_Term3" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms" unique_id=1425491368]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term3" unique_id=957222339]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="XScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Term3" unique_id=957420221]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("4_t1425")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms" unique_id=1341146237]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Yval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms" unique_id=520146387]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_XY" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG5/BasisX_Yval_Terms/Yval_Result" unique_id=812680217]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG6" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=969481371]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.10608334, 0.19, 0.095, 0.2509804)
+
+[node name="BasisY_Yval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6" unique_id=305969524]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.0
+offset_top = -55.0
+offset_right = 114.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Yval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms" unique_id=1239016622]
+layout_mode = 2
+
+[node name="Yval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term1" unique_id=1487483817]
+layout_mode = 2
+text = "   cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term1" unique_id=2099887905]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Yval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term1" unique_id=2058350498]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term1" unique_id=206937277]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Yval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms" unique_id=1485173720]
+layout_mode = 2
+
+[node name="Yval6" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=1852851050]
+layout_mode = 2
+text = " - sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=1162385688]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Yval8" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=681369683]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=1401018656]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Yval9" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=41693649]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term2" unique_id=1404678002]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Yval_Term3" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms" unique_id=12356391]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term3" unique_id=1180317035]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="YScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Term3" unique_id=1135355923]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("5_iub0k")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms" unique_id=13512639]
+layout_mode = 2
+
+[node name="Yval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms" unique_id=766391575]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_YY" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG6/BasisY_Yval_Terms/Yval_Result" unique_id=1843451740]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG7" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=965689249]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.11339999, 0.11661999, 0.21, 0.2509804)
+
+[node name="BasisZ_Yval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7" unique_id=1523760181]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.0
+offset_top = -41.5
+offset_right = 78.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Yval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms" unique_id=1025156547]
+layout_mode = 2
+
+[node name="Yval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term1" unique_id=693090726]
+layout_mode = 2
+text = "  -sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term1" unique_id=1794598949]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Yval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term1" unique_id=1878663148]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term1" unique_id=1583819271]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Yval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms" unique_id=378726779]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term2" unique_id=1904480235]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ZScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Term2" unique_id=569987183]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("6_hia5e")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms" unique_id=26430665]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Yval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms" unique_id=296106405]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_ZY" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG7/BasisZ_Yval_Terms/Yval_Result" unique_id=281296197]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG8" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=1124971024]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.17, 0.17, 0.17, 0.49803922)
+
+[node name="BasisW_Yval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG8" unique_id=387224613]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Yval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG8/BasisW_Yval_Terms" unique_id=1721409030]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_WY" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG8/BasisW_Yval_Terms/Yval_Term1" unique_id=1716921454]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("18_jqi7j")
+horizontal_alignment = 2
+
+[node name="ElementBG9" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=981634556]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.25882354, 0.13725491, 0.13725491, 0.2509804)
+
+[node name="BasisX_Zval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9" unique_id=138416999]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.0
+offset_top = -55.0
+offset_right = 114.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Zval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms" unique_id=1284586164]
+layout_mode = 2
+
+[node name="Zval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term1" unique_id=356808682]
+layout_mode = 2
+text = "   sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term1" unique_id=91886121]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Zval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term1" unique_id=1659639217]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term1" unique_id=1646916072]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Zval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms" unique_id=143757806]
+layout_mode = 2
+
+[node name="Zval6" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=334161226]
+layout_mode = 2
+text = " - cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=949402397]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Zval8" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=596950338]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=1789392327]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Zval10" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=1391380329]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term2" unique_id=1005049143]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Zval_Term3" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms" unique_id=334039371]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term3" unique_id=972352948]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("5_12lk8")
+
+[node name="XScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Term3" unique_id=1514413265]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("4_t1425")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms" unique_id=158218479]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Zval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms" unique_id=2086670348]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_XZ" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG9/BasisX_Zval_Terms/Zval_Result" unique_id=1466238906]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG10" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=772158942]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.10608334, 0.19, 0.095, 0.2509804)
+
+[node name="BasisY_Zval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10" unique_id=232866678]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.0
+offset_top = -55.0
+offset_right = 114.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Zval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms" unique_id=1313556818]
+layout_mode = 2
+
+[node name="Zval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term1" unique_id=1989648145]
+layout_mode = 2
+text = "   sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term1" unique_id=1916988409]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Zval3" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term1" unique_id=89333565]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term1" unique_id=1829804008]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Zval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms" unique_id=614748830]
+layout_mode = 2
+
+[node name="Zval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=300743547]
+layout_mode = 2
+text = " + cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=475376652]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Zval5" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=1602395044]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=736515143]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Zval6" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=1949793156]
+layout_mode = 2
+text = "*sin"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Z-Angle2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term2" unique_id=212914246]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("11_wp6dv")
+
+[node name="Zval_Term3" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms" unique_id=1736024253]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term3" unique_id=565239634]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="YScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Term3" unique_id=624812625]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("5_iub0k")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms" unique_id=853549376]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Zval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms" unique_id=1270179259]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_YZ" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG10/BasisY_Zval_Terms/Zval_Result" unique_id=588098950]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG11" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=1672240148]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.11339999, 0.11661999, 0.21, 0.2509804)
+
+[node name="BasisZ_Zval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11" unique_id=1980807436]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.0
+offset_top = -41.5
+offset_right = 78.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Zval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms" unique_id=1875280287]
+layout_mode = 2
+
+[node name="Zval2" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term1" unique_id=785940813]
+layout_mode = 2
+text = "   cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="X-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term1" unique_id=513675452]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("12_h62o7")
+
+[node name="Zval4" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term1" unique_id=1266737234]
+layout_mode = 2
+text = "*cos"
+label_settings = ExtResource("17_hia5e")
+
+[node name="Y-Angle" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term1" unique_id=1157711581]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("10_1yrig")
+
+[node name="Zval_Term2" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms" unique_id=2047819013]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term2" unique_id=1870117724]
+layout_mode = 2
+text = " *"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ZScalar" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Term2" unique_id=1597376008]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("6_hia5e")
+
+[node name="HSeparator" type="HSeparator" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms" unique_id=944817306]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1000, 1)
+layout_mode = 2
+
+[node name="Zval_Result" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms" unique_id=1536924220]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_ZZ" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG11/BasisZ_Zval_Terms/Zval_Result" unique_id=890288377]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("17_jqi7j")
+
+[node name="ElementBG12" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=914587980]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.17, 0.17, 0.17, 0.49803922)
+
+[node name="BasisW_Zval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG12" unique_id=1167236224]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Zval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG12/BasisW_Zval_Terms" unique_id=1360322336]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_WZ" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG12/BasisW_Zval_Terms/Zval_Term1" unique_id=1352482235]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("19_4aity")
+
+[node name="ElementBG13" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=362764532]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.25882354, 0.13725491, 0.13725491, 0.2509804)
+
+[node name="BasisX_Wval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG13" unique_id=636581862]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Wval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG13/BasisX_Wval_Terms" unique_id=1572900383]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_XW" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG13/BasisX_Wval_Terms/Wval_Term1" unique_id=955998081]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ElementBG14" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=88223420]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.10608334, 0.19, 0.095, 0.2509804)
+
+[node name="BasisY_Wval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG14" unique_id=164079254]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Wval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG14/BasisY_Wval_Terms" unique_id=2088253249]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_YW" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG14/BasisY_Wval_Terms/Wval_Term1" unique_id=1073318070]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ElementBG15" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=2097640402]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.11339999, 0.11661999, 0.21, 0.2509804)
+
+[node name="BasisZ_Wval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG15" unique_id=1258949972]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Wval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG15/BasisZ_Wval_Terms" unique_id=1428263967]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_ZW" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG15/BasisZ_Wval_Terms/Wval_Term1" unique_id=1197427323]
+layout_mode = 2
+text = "0.00"
+label_settings = ExtResource("17_hia5e")
+
+[node name="ElementBG16" type="ColorRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements" unique_id=1388981072]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+color = Color(0.17, 0.17, 0.17, 0.49803922)
+
+[node name="BasisW_Wval_Terms" type="VBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG16" unique_id=565248338]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -11.0
+offset_right = 16.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Wval_Term1" type="HBoxContainer" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG16/BasisW_Wval_Terms" unique_id=131311885]
+layout_mode = 2
+alignment = 2
+
+[node name="Result_WW" type="Label" parent="MatrixExpandedBG/MatrixExpanded/Matrix/Elements/ElementBG16/BasisW_Wval_Terms/Wval_Term1" unique_id=1658776272]
+layout_mode = 2
+text = "1.00"
+label_settings = ExtResource("17_hia5e")
+
+[node name="RightBracket" type="TextureRect" parent="MatrixExpandedBG/MatrixExpanded/Matrix" unique_id=770202060]
+layout_mode = 2
+texture = ExtResource("28_ylu7f")
+
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TextEntries/XEdit" to="." method="_on_x_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TextEntries/YEdit" to="." method="_on_y_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TextEntries/ZEdit" to="." method="_on_z_edit_text_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/Sliders/XSlider" to="." method="_on_x_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/Sliders/YSlider" to="." method="_on_y_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/Sliders/ZSlider" to="." method="_on_z_slider_value_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/ScaleTextEntries/XScaleEdit" to="." method="_on_x_scale_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/ScaleTextEntries/YScaleEdit" to="." method="_on_y_scale_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/ScaleTextEntries/ZScaleEdit" to="." method="_on_z_scale_edit_text_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/ScaleSliders/XScaleSlider" to="." method="_on_x_scale_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/ScaleSliders/YScaleSlider" to="." method="_on_y_scale_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/ScaleSliders/ZScaleSlider" to="." method="_on_z_scale_slider_value_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TranslateTextEntries/XTranslateEdit" to="." method="_on_x_translate_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TranslateTextEntries/YTranslateEdit" to="." method="_on_y_translate_edit_text_changed"]
+[connection signal="text_changed" from="TransformControlsBG/VBoxContainer/TranslateTextEntries/ZTranslateEdit" to="." method="_on_z_translate_edit_text_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/TranslateSliders/XTranslateSlider" to="." method="_on_x_translate_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/TranslateSliders/YTranslateSlider" to="." method="_on_y_translate_slider_value_changed"]
+[connection signal="value_changed" from="TransformControlsBG/VBoxContainer/TranslateSliders/ZTranslateSlider" to="." method="_on_z_translate_slider_value_changed"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer/HideXRotnInfo" to="." method="_on_hide_x_rotn_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer/HideYRotnInfo" to="." method="_on_hide_y_rotn_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer/HideZRotnInfo" to="." method="_on_hide_z_rotn_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2/HideXLocInfo" to="." method="_on_hide_x_loc_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2/HideYLocInfo" to="." method="_on_hide_y_loc_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowHideInfo/ShowHideInfo/HBoxContainer2/HideZLocInfo" to="." method="_on_hide_z_loc_info_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/VBoxContainer2/ShowExpandedMatrix" to="." method="_on_show_expanded_matrix_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowSpatialPlanes" to="." method="_on_show_spatial_planes_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowEulerGimbals" to="." method="_on_show_euler_gimbals_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowLocalBasisVectors" to="." method="_on_show_local_basis_vectors_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowWorldGrid" to="." method="_on_show_world_grid_button_up"]
+[connection signal="button_up" from="TransformControlsBG/VBoxContainer/ShowWorldAxes" to="." method="_on_show_world_axes_button_up"]

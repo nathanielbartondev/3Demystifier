@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://jjixkkpxd7pl"]
+
+[ext_resource type="FontFile" uid="uid://cqv2iras4ya1l" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-BoldItalic.ttf" id="1_pgyfc"]
+
+[resource]
+font = ExtResource("1_pgyfc")
+font_color = Color(0, 0, 0.7058824, 1)
+outline_size = 4

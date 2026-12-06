@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://s7butlthwqro"]
+
+[ext_resource type="PackedScene" uid="uid://bi0ssjkttcxac" path="res://UnitCircleX.tscn" id="1_fkb0x"]
+[ext_resource type="Script" uid="uid://dw7q3xgnglh1d" path="res://Scripts/DemoMesh.gd" id="2_p6rbw"]
+[ext_resource type="PackedScene" uid="uid://cugv6mibmudpf" path="res://UnitCircleY.tscn" id="2_xne2b"]
+[ext_resource type="PackedScene" uid="uid://cmylgl6qm5qjr" path="res://UnitCircleZ.tscn" id="3_dosk7"]
+[ext_resource type="PackedScene" uid="uid://b76d54xbtoq8u" path="res://LocalBasisVectors.tscn" id="4_ft3rs"]
+[ext_resource type="ArrayMesh" uid="uid://bn4aamlt5wvw0" path="res://Models/BlenderMonke.obj" id="4_xne2b"]
+[ext_resource type="Material" uid="uid://cet0jumw6blp4" path="res://Materials/MAT_UnitSphereBound.tres" id="5_p6rbw"]
+[ext_resource type="Script" uid="uid://kka3yr1kuyow" path="res://Scripts/ViewportCam.gd" id="5_qoy8y"]
+[ext_resource type="Script" uid="uid://cc5ye3sdf0ibq" path="res://Scripts/UnitSphere.gd" id="5_xb7jo"]
+[ext_resource type="ArrayMesh" uid="uid://bwxd2im812hvo" path="res://Models/UnitSphereBoundPts.obj" id="6_nwsia"]
+[ext_resource type="PackedScene" uid="uid://dd43yuit6issv" path="res://TransformWindow.tscn" id="8_bl8mw"]
+[ext_resource type="PackedScene" uid="uid://qrukkfarlhoc" path="res://SpatialPlanes.tscn" id="10_nwsia"]
+[ext_resource type="Texture2D" uid="uid://blnfccsdm7iph" path="res://Textures/GridTile.png" id="12_qoy8y"]
+[ext_resource type="Script" uid="uid://dp0138cqxnpij" path="res://Scripts/WorldGrid.gd" id="14_tpicu"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6qj8l"]
+
+[sub_resource type="Sky" id="Sky_6k4ke"]
+sky_material = SubResource("ProceduralSkyMaterial_6qj8l")
+
+[sub_resource type="Environment" id="Environment_7658b"]
+background_mode = 2
+sky = SubResource("Sky_6k4ke")
+fog_enabled = true
+fog_light_color = Color(0.1445, 0.154275, 0.17, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p6rbw"]
+albedo_color = Color(1, 0.7882353, 0, 1)
+metallic = 1.0
+roughness = 0.4
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ylkns"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7658b"]
+transparency = 1
+albedo_texture = ExtResource("12_qoy8y")
+uv1_scale = Vector3(200, 200, 200)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ylkns"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xl8yp"]
+albedo_color = Color(0.49019608, 0.09803922, 0.09803922, 1)
+emission_enabled = true
+emission = Color(0.49019608, 0.09803922, 0.09803922, 1)
+emission_energy_multiplier = 10.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qoy8y"]
+albedo_color = Color(0.1254902, 0.49019608, 0.09803922, 1)
+emission_enabled = true
+emission = Color(0.1254902, 0.49019608, 0.09803922, 1)
+emission_energy_multiplier = 10.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5h8n"]
+albedo_color = Color(0.09803922, 0.1254902, 0.49019608, 1)
+emission_enabled = true
+emission = Color(0.09803922, 0.1254902, 0.49019608, 1)
+emission_energy_multiplier = 10.0
+
+[node name="SceneRoot" type="Node3D" unique_id=2069763271]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1519882985]
+environment = SubResource("Environment_7658b")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1039066319]
+transform = Transform3D(0.6597113, 0.5658016, 0.49462062, 0, -0.65816104, 0.7528772, 0.75151914, -0.49668157, -0.4341963, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=36723622]
+transform = Transform3D(0.7071068, -0.29883626, 0.6408564, 0, 0.9063078, 0.42261827, -0.7071068, -0.29883626, 0.6408564, 1.7, 1.3, 1.7)
+top_level = true
+size = 2.887
+script = ExtResource("5_qoy8y")
+
+[node name="DemoMesh" type="MeshInstance3D" parent="." unique_id=284873161]
+rotation_order = 0
+top_level = true
+mesh = ExtResource("4_xne2b")
+surface_material_override/0 = SubResource("StandardMaterial3D_p6rbw")
+script = ExtResource("2_p6rbw")
+
+[node name="LocalBasisVectors" parent="DemoMesh" unique_id=556367753 instance=ExtResource("4_ft3rs")]
+
+[node name="SpatialPlanes" parent="DemoMesh" unique_id=562777720 instance=ExtResource("10_nwsia")]
+visible = false
+
+[node name="UnitSphere" type="Node3D" parent="." unique_id=295043681]
+script = ExtResource("5_xb7jo")
+
+[node name="UnitCircleX" parent="UnitSphere" unique_id=62897198 instance=ExtResource("1_fkb0x")]
+
+[node name="UnitCircleY" parent="UnitSphere" unique_id=289677482 instance=ExtResource("2_xne2b")]
+
+[node name="UnitCircleZ" parent="UnitSphere" unique_id=2119170345 instance=ExtResource("3_dosk7")]
+
+[node name="UnitSphereBoundPts" type="MeshInstance3D" parent="UnitSphere" unique_id=1429639962]
+transform = Transform3D(1.02, 0, 0, 0, 1.02, 0, 0, 0, 1.02, 0, 0, 0)
+visible = false
+mesh = ExtResource("6_nwsia")
+surface_material_override/0 = ExtResource("5_p6rbw")
+
+[node name="TransformWindow" parent="." unique_id=472823195 instance=ExtResource("8_bl8mw")]
+
+[node name="WorldGrid" type="MeshInstance3D" parent="." unique_id=1038355715]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+mesh = SubResource("PlaneMesh_ylkns")
+surface_material_override/0 = SubResource("StandardMaterial3D_7658b")
+script = ExtResource("14_tpicu")
+
+[node name="WorldAxis_X" type="MeshInstance3D" parent="." unique_id=1028145450]
+transform = Transform3D(100, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+mesh = SubResource("BoxMesh_ylkns")
+surface_material_override/0 = SubResource("StandardMaterial3D_xl8yp")
+
+[node name="WorldAxis_Y" type="MeshInstance3D" parent="." unique_id=1051085535]
+transform = Transform3D(-4.371139e-06, -0.01, 0, 100, -4.3711385e-10, 0, 0, 0, 0.01, 0, 0, 0)
+mesh = SubResource("BoxMesh_ylkns")
+surface_material_override/0 = SubResource("StandardMaterial3D_qoy8y")
+
+[node name="WorldAxis_Z" type="MeshInstance3D" parent="." unique_id=813682968]
+transform = Transform3D(-4.371139e-06, 0, 0.01, 0, 0.01, 0, -100, 0, -4.3711385e-10, 0, 0, 0)
+mesh = SubResource("BoxMesh_ylkns")
+surface_material_override/0 = SubResource("StandardMaterial3D_u5h8n")

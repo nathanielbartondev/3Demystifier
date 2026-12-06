@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://dc7otqv8rog2d"]
+
+[ext_resource type="FontFile" uid="uid://dqusabsmvjfn1" path="res://SansationFont/Sansation-Light.ttf" id="1_btfk4"]
+
+[resource]
+font = ExtResource("1_btfk4")
+font_color = Color(1, 0.19437584, 0.14415261, 1)

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://qrukkfarlhoc"]
+
+[ext_resource type="ArrayMesh" uid="uid://0f66pk2jruku" path="res://Models/SpatialPlaneX.obj" id="1_a0awq"]
+[ext_resource type="Script" uid="uid://mjgacjq3issh" path="res://Scripts/SpatialPlanes.gd" id="1_bjtph"]
+[ext_resource type="Material" uid="uid://7fk2abju3e81" path="res://Materials/MAT_UnitCircleX.tres" id="2_bjtph"]
+[ext_resource type="ArrayMesh" uid="uid://8uf1yd87np8d" path="res://Models/SpatialPlaneY.obj" id="3_o185a"]
+[ext_resource type="Material" uid="uid://d2fq3e8ybfarg" path="res://Materials/MAT_UnitCircleY.tres" id="4_y6b7p"]
+[ext_resource type="ArrayMesh" uid="uid://dfj340d3m0hq4" path="res://Models/SpatialPlaneZ.obj" id="5_4wpte"]
+[ext_resource type="Material" uid="uid://d0kv3jeu0lbtk" path="res://Materials/MAT_UnitCircleZ.tres" id="6_e3u5j"]
+
+[node name="SpatialPlanes" type="Node3D" unique_id=562777720]
+script = ExtResource("1_bjtph")
+
+[node name="SpatialPlaneX" type="MeshInstance3D" parent="." unique_id=498068809]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = ExtResource("1_a0awq")
+surface_material_override/0 = ExtResource("2_bjtph")
+
+[node name="SpatialPlaneY" type="MeshInstance3D" parent="." unique_id=1226921355]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = ExtResource("3_o185a")
+surface_material_override/0 = ExtResource("4_y6b7p")
+
+[node name="SpatialPlaneZ" type="MeshInstance3D" parent="." unique_id=2114419231]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = ExtResource("5_4wpte")
+surface_material_override/0 = ExtResource("6_e3u5j")

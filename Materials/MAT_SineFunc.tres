@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jnw15xd8v7mg"]
+
+[ext_resource type="Texture2D" uid="uid://c18j16rnpcq1c" path="res://Textures/SineCropped.png" id="1_t6p1m"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_t6p1m")
+emission_enabled = true
+emission_energy_multiplier = 2.0
+emission_texture = ExtResource("1_t6p1m")

@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cugv6mibmudpf"]
+
+[ext_resource type="ArrayMesh" uid="uid://d0k1cguegjdfs" path="res://Models/UnitCircleY_Bound.obj" id="1_faii2"]
+[ext_resource type="Script" uid="uid://cs7v8hlpyxts2" path="res://Scripts/UnitCircleY.gd" id="1_xqiv1"]
+[ext_resource type="Material" uid="uid://d2fq3e8ybfarg" path="res://Materials/MAT_UnitCircleY.tres" id="2_vbayr"]
+[ext_resource type="ArrayMesh" uid="uid://dthdrl5a6wdk6" path="res://Models/RotnMarkerY.obj" id="3_faii2"]
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="4_vbayr"]
+
+[node name="UnitCircleY" type="Node3D" unique_id=289677482]
+script = ExtResource("1_xqiv1")
+
+[node name="UnitCircleY_Bound" type="MeshInstance3D" parent="." unique_id=1697383473]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+rotation_order = 0
+mesh = ExtResource("1_faii2")
+surface_material_override/0 = ExtResource("2_vbayr")
+
+[node name="RotnMarkerY" type="MeshInstance3D" parent="UnitCircleY_Bound" unique_id=1108961829]
+mesh = ExtResource("3_faii2")
+surface_material_override/0 = ExtResource("2_vbayr")
+
+[node name="INFO_RotnMarkerRotn" type="Label3D" parent="UnitCircleY_Bound/RotnMarkerY" unique_id=807335328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.2)
+visible = false
+billboard = 1
+no_depth_test = true
+outline_modulate = Color(0.38039216, 0.65882355, 0.15294118, 1)
+text = "rotn: 0.00 deg, 0.00π rad"
+font = ExtResource("4_vbayr")
+font_size = 20
+outline_size = 4
+
+[node name="INFO_RotnMatrixY" type="Label3D" parent="UnitCircleY_Bound/RotnMarkerY" unique_id=1018963484]
+visible = false

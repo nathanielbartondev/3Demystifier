@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://b76d54xbtoq8u"]
+
+[ext_resource type="ArrayMesh" uid="uid://dutgyyn7nomxg" path="res://Models/X_Basis.obj" id="1_jf2yt"]
+[ext_resource type="Script" uid="uid://bn68ge12s8ikb" path="res://Scripts/LocalBasisVectors.gd" id="1_nycnx"]
+[ext_resource type="Material" uid="uid://7fk2abju3e81" path="res://Materials/MAT_UnitCircleX.tres" id="2_ncnwb"]
+[ext_resource type="ArrayMesh" uid="uid://bgd42f0a7b4pi" path="res://Models/Y_Basis.obj" id="3_nycnx"]
+[ext_resource type="Material" uid="uid://d2fq3e8ybfarg" path="res://Materials/MAT_UnitCircleY.tres" id="4_efyoj"]
+[ext_resource type="FontFile" uid="uid://bisnopuib4mfv" path="res://IosevkaCharonMonoFont/Iosevka_Charon_Mono/IosevkaCharonMono-Bold.ttf" id="4_s1uhs"]
+[ext_resource type="ArrayMesh" uid="uid://y2o7sa3b0rn8" path="res://Models/Z_Basis.obj" id="5_s1uhs"]
+[ext_resource type="Material" uid="uid://d0kv3jeu0lbtk" path="res://Materials/MAT_UnitCircleZ.tres" id="6_o1bah"]
+
+[node name="LocalBasisVectors" type="Node3D" unique_id=556367753]
+rotation_order = 0
+script = ExtResource("1_nycnx")
+
+[node name="BasisX" type="MeshInstance3D" parent="." unique_id=627444205]
+mesh = ExtResource("1_jf2yt")
+surface_material_override/0 = ExtResource("2_ncnwb")
+
+[node name="Endpoint" type="Node3D" parent="BasisX" unique_id=369742762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+
+[node name="BasisX_Loc" type="Label3D" parent="BasisX/Endpoint" unique_id=1358482247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, 0)
+visible = false
+billboard = 1
+no_depth_test = true
+modulate = Color(1, 0.5019608, 0.5019608, 1)
+text = "loc: (1.00, 0.00, 0.00)"
+font = ExtResource("4_s1uhs")
+font_size = 24
+outline_size = 10
+
+[node name="BasisY" type="MeshInstance3D" parent="." unique_id=277906918]
+mesh = ExtResource("3_nycnx")
+surface_material_override/0 = ExtResource("4_efyoj")
+
+[node name="Endpoint" type="Node3D" parent="BasisY" unique_id=567211712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="BasisY_Loc" type="Label3D" parent="BasisY/Endpoint" unique_id=1651229068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+visible = false
+billboard = 1
+no_depth_test = true
+modulate = Color(0.5019608, 1, 0.5019608, 1)
+text = "loc: (0.00, 1.00, 0.00)"
+font = ExtResource("4_s1uhs")
+font_size = 24
+outline_size = 10
+
+[node name="BasisZ" type="MeshInstance3D" parent="." unique_id=215894631]
+mesh = ExtResource("5_s1uhs")
+surface_material_override/0 = ExtResource("6_o1bah")
+
+[node name="Endpoint" type="Node3D" parent="BasisZ" unique_id=1879561635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="BasisZ_Loc" type="Label3D" parent="BasisZ/Endpoint" unique_id=1169681796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.2)
+visible = false
+billboard = 1
+no_depth_test = true
+modulate = Color(0.5019608, 0.5019608, 1, 1)
+text = "loc: (0.00, 0.00, 1.00)"
+font = ExtResource("4_s1uhs")
+font_size = 24
+outline_size = 10
